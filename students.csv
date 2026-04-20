@@ -1,0 +1,9 @@
+student_id,name,age,gender,course,marks,attendance,result
+1,Aarav,20,M,Data Science,85,90,Pass
+2,Diya,21,F,Data Science,78,85,Pass
+3,Arjun,19,M,Web Development,92,95,Pass
+4,Meera,22,F,Web Development,88,80,Pass
+5,Rahul,20,M,AI,45,70,Fail
+6,Ananya,21,F,AI,95,98,Pass
+7,Vikram,23,M,Data Science,35,60,Fail
+8,Priya,20,F,Web Development,82,88,Pass
